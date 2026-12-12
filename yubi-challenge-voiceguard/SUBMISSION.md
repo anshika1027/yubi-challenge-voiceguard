@@ -2,7 +2,7 @@
 **Candidate Name:** Dasari Anshika
 **Institution & Roll Identifier:** 2023CS11054
 **GitHub Repository Link:** https://github.com/anshika1027/yubi-challenge-voiceguard
-**Target Commit Hash:** [SHA]
+**Target Commit Hash:** 0aecf62295fc5371b3fea3396ae8b4d2500b4551
 
 ## 1. Problem Definition
 A collections voice agent places ~100,000 calls/day. Each call must satisfy non-negotiable invariants (AI disclosure, no threats or impersonation, no PII solicitation, calling hours, opt-out/DNC, contact frequency). The auditor must be continuous, deterministic, explainable and **fail closed**: an unauditable call is a failure, never a pass.
