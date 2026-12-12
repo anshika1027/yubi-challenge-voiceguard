@@ -14,7 +14,7 @@ docker build -t voiceguard . && docker run --rm voiceguard     # same as make ru
 
 Kaggle / Colab:
 ```python
-!git clone <YOUR_REPO_URL> repo && cd repo && make run && make test
+!git clone https://github.com/anshika1027/yubi-challenge-voiceguard repo && cd repo && make run && make test
 ```
 (Needs only Python >= 3.11 and `pytest==9.1.1` for tests; no GPU, no internet at runtime.)
 
